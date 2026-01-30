@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الأوراق المدرسية</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --bg-color: #f4f7f6;
+            --text-color: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav {
+            background: #fff;
+            padding: 1rem;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--primary-color);
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover { color: var(--secondary-color); }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--secondary-color);
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-5px); }
+
+        .card h3 { margin-top: 0; color: var(--primary-color); }
+
+        .btn-download {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: var(--secondary-color);
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: #ddd;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>بوابة النماذج المدرسية الرقمية</h1>
+    <p>كل ما يحتاجه المعلم والإداري في مكان واحد</p>
+</header>
+
+<nav>
+    <a href="#tests">نماذج الاختبارات</a>
+    <a href="#records">السجلات</a>
+    <a href="#followup">متابعة الأعمال</a>
+    <a href="#attendance">الغياب والسلوك</a>
+</nav>
+
+<div class="container">
+    <section id="tests" class="card">
+        <h3>📄 نماذج الاختبارات</h3>
+        <p>تشمل اختبارات الفترات، الاختبارات النهائية، وبنوك الأسئلة لجميع المواد.</p>
+        <a href="#" class="btn-download">تصفح النماذج</a>
+    </section>
+
+    <section id="records" class="card">
+        <h3>📂 السجلات المدرسية</h3>
+        <p>سجلات التحضير، سجلات الإنجاز، وسجلات الاجتماعات الدورية.</p>
+        <a href="#" class="btn-download">تحميل السجلات</a>
+    </section>
+
+    <section id="followup" class="card">
+        <h3>📊 متابعة أعمال السنة</h3>
+        <p>كشوف رصد الدرجات، المشاركة، والمهام الأدائية للطلاب.</p>
+        <a href="#" class="btn-download">فتح الكشوف</a>
+    </section>
+
+    <section id="attendance" class="card">
+        <h3>⏰ متابعة الغياب</h3>
+        <p>نماذج حصر الغياب اليومي، وأعذار الطلاب الطبية.</p>
+        <a href="#" class="btn-download">تحميل النموذج</a>
+    </section>
+
+    <section id="behavior" class="card">
+        <h3>⚠️ السلوك المخالف</h3>
+        <p>نماذج ضبط السلوك، تقارير المخالفات، وتعهدات الطلاب.</p>
+        <a href="#" class="btn-download">عرض النماذج</a>
+    </section>
+</div>
+
+<footer>
+    <p>تم تصميم الموقع لتسهيل العمل الإداري والتربوي &copy; 2026</p>
+</footer>
+
+</body>
+</html>
